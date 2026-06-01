@@ -1,0 +1,32 @@
+[
+    {
+        "Product": "Kaffee",
+        "Nettoprice": 3.5,
+        "TaxesPercentage": 0.2,
+        "Bruttoprice": 4.2
+    },
+    {
+        "Product": "Brot",
+        "Nettoprice": 2.0,
+        "TaxesPercentage": 0.1,
+        "Bruttoprice": 2.2
+    },
+    {
+        "Product": "Laptop",
+        "Nettoprice": 800.0,
+        "TaxesPercentage": 0.2,
+        "Bruttoprice": 960.0
+    },
+    {
+        "Product": "Buch",
+        "Nettoprice": 15.0,
+        "TaxesPercentage": 0.1,
+        "Bruttoprice": 16.5
+    },
+    {
+        "Product": "Wasser",
+        "Nettoprice": 1.2,
+        "TaxesPercentage": 0.2,
+        "Bruttoprice": 1.44
+    }
+]
