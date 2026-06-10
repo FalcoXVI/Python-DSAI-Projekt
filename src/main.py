@@ -19,7 +19,7 @@ ctk.set_default_color_theme("blue")
 class App: 
     def __init__(self, root): 
         self.root = root 
-        self.root.title("Brutto-Rechner & Exporteur") 
+        self.root.title("Brutto-Rechner") 
         self.root.geometry("640x280") 
         self.root.resizable(False, False) 
          
